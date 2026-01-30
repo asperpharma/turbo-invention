@@ -204,7 +204,7 @@ serve(async (req) => {
 
     // Shopify Admin API configuration
     const SHOPIFY_ACCESS_TOKEN = Deno.env.get("SHOPIFY_ACCESS_TOKEN");
-    const SHOPIFY_STORE_DOMAIN = "lovable-project-milns.myshopify.com";
+    const SHOPIFY_STORE_DOMAIN = "asper-shop.myshopify.com";
     const SHOPIFY_API_VERSION = "2025-01";
 
     if (action === "categorize") {

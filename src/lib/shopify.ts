@@ -1,7 +1,7 @@
 import { toast } from "sonner";
 
 const SHOPIFY_API_VERSION = '2025-07';
-const SHOPIFY_STORE_PERMANENT_DOMAIN = 'lovable-project-milns.myshopify.com';
+const SHOPIFY_STORE_PERMANENT_DOMAIN = 'asper-shop.myshopify.com';
 const SHOPIFY_STOREFRONT_URL = `https://${SHOPIFY_STORE_PERMANENT_DOMAIN}/api/${SHOPIFY_API_VERSION}/graphql.json`;
 // Note: Shopify Storefront tokens are designed for client-side use with read-only access to public data
 const SHOPIFY_STOREFRONT_TOKEN = '9daedc472c5910e742ec88bdaad108e2';

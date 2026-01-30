@@ -295,7 +295,7 @@ async function convertCSVToShopify() {
     console.log(`   - Output files ready for Shopify import!`);
 
     console.log(`\n📝 Next Steps:`);
-    console.log(`   1. Go to Shopify Admin: https://lovable-project-milns.myshopify.com/admin`);
+    console.log(`   1. Go to Shopify Admin: https://asper-shop.myshopify.com/admin`);
     console.log(`   2. Products → Import → Upload ${path.basename(OUTPUT_CSV)}`);
     console.log(`   3. Review and publish products`);
 }
